@@ -36,7 +36,7 @@ export default function NavBar() {
                   : "text-foreground/70 hover:text-foreground"
               }`}
             >
-              Home
+              홈
             </Link>
             <Link
               href="/upload"
@@ -44,7 +44,7 @@ export default function NavBar() {
                 isActive("/upload") ? "text-primary" : "text-foreground/70 hover:text-foreground"
               }`}
             >
-              Upload
+              등록
             </Link>
             <Link
               href="/explore"
@@ -52,7 +52,7 @@ export default function NavBar() {
                 isActive("/explore") ? "text-primary" : "text-foreground/70 hover:text-foreground"
               }`}
             >
-              Explore
+              탐색
             </Link>
           </div>
         </div>
